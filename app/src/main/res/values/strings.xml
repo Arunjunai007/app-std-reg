@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ex1_62</string>
+    <string-array name="city">
+        <item>VNR</item>
+        <item>SVK</item>
+        <item>MDU</item>
+    </string-array>
+
+</resources>
